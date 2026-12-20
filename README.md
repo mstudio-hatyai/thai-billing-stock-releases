@@ -1,2 +1,5 @@
-# thai-billing-stock-releases
-Installers and update feed by M Studio Hatyai (no source code)
+# thai-billing-stock — installers & update feed
+
+ไฟล์ติดตั้งและไฟล์บอกเวอร์ชันสำหรับระบบอัปเดตในโปรแกรมของ M Studio Hatyai (ไม่มีซอร์สโค้ด)
+
+ติดต่อ: LINE @261asezz
